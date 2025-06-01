@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, PlusCircle, Store, Wallet, Percent, ShieldCheck, BrainCircuit } from 'lucide-react';
+import { ArrowRight, PlusCircle, Store, Wallet, Percent, ShieldCheck, BrainCircuit, MessageCircle } from 'lucide-react';
 import Image from 'next/image';
 
 export default function HomePage() {
@@ -66,6 +66,7 @@ export default function HomePage() {
               { title: "Mobile Wallet", description: "Securely store and manage your NFTs with our integrated mobile-friendly wallet.", icon: <Wallet className="h-8 w-8 text-accent" /> },
               { title: "AI Royalty Suggestions", description: "Optimize your NFT royalties with AI-powered recommendations.", icon: <Percent className="h-8 w-8 text-accent" /> },
               { title: "AI-Powered Explanations", description: "Provides clear, tailored explanations of complex crypto concepts, making difficult topics accessible.", icon: <BrainCircuit className="h-8 w-8 text-accent" /> },
+              { title: "Interactive AI Tutor", description: "Facilitates round-the-clock Q&A sessions across a broad range of crypto topics, making learning adaptive and responsive.", icon: <MessageCircle className="h-8 w-8 text-accent" /> },
               { title: "Broad Compatibility", description: "Support for various NFT standards and potential multi-chain capabilities.", icon: <ShieldCheck className="h-8 w-8 text-accent" /> },
             ].map((feature) => (
               <div key={feature.title} className="p-6 bg-card rounded-xl shadow-lg hover:shadow-xl transition-shadow">
