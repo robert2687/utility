@@ -34,7 +34,7 @@ export default function HomePage() {
               <Image
                 src="https://placehold.co/600x400.png"
                 alt="Abstract representation of utility NFTs"
-                data-ai-hint="abstract digital"
+                data-ai-hint="create image for this app"
                 layout="fill"
                 objectFit="cover"
                 className="group-hover:scale-105 transition-transform duration-500"
