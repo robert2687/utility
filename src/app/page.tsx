@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, PlusCircle, Store, Wallet, Percent, ShieldCheck } from 'lucide-react';
+import { ArrowRight, PlusCircle, Store, Wallet, Percent, ShieldCheck, BrainCircuit } from 'lucide-react';
 import Image from 'next/image';
 
 export default function HomePage() {
@@ -65,6 +65,7 @@ export default function HomePage() {
               { title: "Real-World Verification", description: "Verify NFT-based access at physical locations using QR codes or NFC.", icon: <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-accent"><path d="M3 5V3m0 2v2m0-2h2m14 0h2m0 0v2m0-2v-2m-2 0h-2m2 14v2m0 0h-2m0 0h-2m0 0v-2m-14 2v-2m0 0H3m0 0H1m18-2h2m-2 14v-2m2-14h-2m-14 2H3m16 14v-2m-14-2v2M7 7h10v10H7z"/><path d="M9 9v6h6"/></svg> },
               { title: "Mobile Wallet", description: "Securely store and manage your NFTs with our integrated mobile-friendly wallet.", icon: <Wallet className="h-8 w-8 text-accent" /> },
               { title: "AI Royalty Suggestions", description: "Optimize your NFT royalties with AI-powered recommendations.", icon: <Percent className="h-8 w-8 text-accent" /> },
+              { title: "AI-Powered Explanations", description: "Provides clear, tailored explanations of complex crypto concepts, making difficult topics accessible.", icon: <BrainCircuit className="h-8 w-8 text-accent" /> },
               { title: "Broad Compatibility", description: "Support for various NFT standards and potential multi-chain capabilities.", icon: <ShieldCheck className="h-8 w-8 text-accent" /> },
             ].map((feature) => (
               <div key={feature.title} className="p-6 bg-card rounded-xl shadow-lg hover:shadow-xl transition-shadow">
